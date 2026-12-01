@@ -1,0 +1,1 @@
+import DataList from '@/components/DataList';export default function Page(){return <DataList title="My applications" endpoint="/api/applications/mine" columns={[{key:'tuitionTitle',label:'Tuition'},{key:'tutorEmail',label:'Tutor'},{key:'monthlyFee',label:'Monthly fee'},{key:'status',label:'Status'},{key:'appliedAt',label:'Applied'}]}/>}

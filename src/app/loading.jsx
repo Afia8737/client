@@ -1,0 +1,1 @@
+export default function Loading(){return <main className="container py-24"><div className="mb-8 h-10 w-64 animate-pulse rounded bg-slate-200"/><div className="grid-auto">{[1,2,3,4].map(x=><div key={x} className="card h-72 animate-pulse bg-slate-100"/>)}</div></main>}

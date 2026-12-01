@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function Page(){return <main className="container py-32 text-center"><h1 className="heading">Checkout cancelled</h1><p className="muted mt-3">No payment was completed.</p><Link className="btn btn-primary mt-8" href="/pricing">Return to pricing</Link></main>}

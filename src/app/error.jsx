@@ -1,0 +1,1 @@
+'use client';import Link from 'next/link';export default function ErrorPage({reset}){return <main className="container py-32 text-center"><h1 className="heading">Something went wrong</h1><p className="muted my-4">Please try again.</p><button className="btn btn-primary" onClick={()=>reset()}>Try again</button> <Link className="btn btn-outline" href="/">Back to home</Link></main>}

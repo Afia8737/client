@@ -1,0 +1,1 @@
+'use client';import {useEffect} from 'react';export default function Dashboard(){useEffect(()=>{try{let u=JSON.parse(localStorage.getItem('ml_user')||'null');location.replace(u?`/dashboard/${u.role}`:'/sign-in')}catch{location.replace('/sign-in')}},[]);return <main className="container py-24">Opening your dashboard…</main>}

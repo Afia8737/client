@@ -1,0 +1,1 @@
+import DashboardOverview from '@/components/Overview';export default function Page(){return <DashboardOverview role="student" title="Student overview" stats={['Total applied tuitions','Accepted applications','Pending applications','Current plan']}/>}
