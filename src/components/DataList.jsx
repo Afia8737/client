@@ -1,7 +1,7 @@
 'use client';
-import { useEffect, useState } from 'react';
-import { api } from '@/lib/api';
-import { toast } from 'sonner';
+//import { useEffect, useState } from 'react';
+//import { api } from '@/lib/api';
+//import { toast } from 'sonner';
 
 // Turns "/api/admin/tuitions/:_id/approve" into a real URL using the row's data.
 // Also still works if a client component passes a function.
