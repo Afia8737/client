@@ -1,7 +1,12 @@
+<<<<<<< HEAD
 
 'use client';
 
 import { useState } from 'react';
+=======
+'use client';
+import {useState} from 'react';
+>>>>>>> 31a48cb (profile)
 import Link from 'next/link';
 import { toast } from 'sonner';
 import { api } from '@/lib/api';
